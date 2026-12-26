@@ -1,0 +1,23 @@
+{
+  "name": "x-leave-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "test:e2e": "node tests/smoke.mjs"
+  },
+  "dependencies": {
+    "antdv-next": "1.7.1",
+    "dayjs": "1.11.13",
+    "lucide-vue-next": "0.577.0",
+    "vue": "3.5.26"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.0.8",
+    "playwright": "1.58.2",
+    "typescript": "5.9.3",
+    "vite": "8.1.4",
+    "vue-tsc": "3.3.7"
+  }
+}
